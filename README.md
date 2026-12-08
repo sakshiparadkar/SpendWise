@@ -14,6 +14,8 @@ Managing personal finances involves more than tracking expenses. Understanding s
 
 **SpendWise AI** provides an interactive platform where users can upload their transaction data or explore sample financial data to analyze their income, expenses, savings, and spending behaviour.
 
+
+
 ## ✨ Key Features
 
 ### 📊 1. Financial Analytics Dashboard
@@ -95,6 +97,27 @@ The forecasting model uses a baseline comparison rather than assuming that a com
 
 ---
 
+## 📸 Application Screenshots
+
+### 1. Financial Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 2. Transaction Data Upload
+![Upload Data](screenshots/upload-data.png)
+
+### 3. Expense Forecasting
+![Forecast](screenshots/forecast.png)
+
+### 4. Spending Pattern Clustering
+![K-Means Patterns](screenshots/k-means-patterns.png)
+
+### 5. Unusual Spending Alerts
+![Alerts](screenshots/unusual_spends.png)
+
+### 6. Budget Planning
+![Budget](screenshots/budget-planner.png)
+
+
 ## 📁 Project Structure
 
 ```text
@@ -107,9 +130,11 @@ SpendWise-AI/
 │
 └── screenshots/
     ├── dashboard.png
+    ├── upload-data.png
     ├── forecast.png
-    ├── alerts.png
-    └── budget.png
+    ├── k-means-patterns.png
+    ├── unusual_spends.png
+    └── budget-planner.png
 ```
 
 ---
@@ -185,26 +210,6 @@ date,description,amount,type,category
 ```
 
 The project also includes automatically generated sample financial data for exploring the application without uploading a dataset.
-
----
-
-## 📸 Application Screenshots
-
-### 1. Financial Dashboard
-<!-- Add dashboard screenshot here -->
-![Dashboard](screenshots/dashboard.png)
-
-### 2. Expense Forecasting
-<!-- Add forecast screenshot here -->
-![Forecast](screenshots/forecast.png)
-
-### 3. Unusual Spending Alerts
-<!-- Add alerts screenshot here -->
-![Alerts](screenshots/alerts.png)
-
-### 4. Budget Planning
-<!-- Add budget screenshot here -->
-![Budget](screenshots/budget.png)
 
 ---
 
