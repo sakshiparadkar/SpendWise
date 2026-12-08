@@ -1,0 +1,49 @@
+date,description,amount,type,category
+2026-10-01,Salary,30000,Income,Salary
+2026-10-01,BigBasket,705,Expense,Groceries
+2026-10-03,House rent,9000,Expense,Rent
+2026-10-03,Metro recharge,282,Expense,Travel
+2026-10-04,BigBasket,430,Expense,Groceries
+2026-10-06,Uber ride,210,Expense,Travel
+2026-10-07,Uber ride,83,Expense,Travel
+2026-10-10,Train pass,285,Expense,Travel
+2026-10-11,Canteen,290,Expense,Food
+2026-10-15,Zomato order,250,Expense,Food
+2026-10-17,Uber ride,173,Expense,Travel
+2026-10-17,DMart,575,Expense,Groceries
+2026-10-19,Swiggy order,343,Expense,Food
+2026-10-20,Canteen,169,Expense,Food
+2026-10-21,Canteen,317,Expense,Food
+2026-10-23,Canteen,471,Expense,Food
+2026-10-23,Canteen,304,Expense,Food
+2026-10-26,Kirana store,762,Expense,Groceries
+2026-10-27,Uber ride,289,Expense,Travel
+2026-10-28,Zomato order,415,Expense,Food
+2026-10-28,Uber ride,105,Expense,Travel
+2026-10-28,Train pass,195,Expense,Travel
+2026-10-30,Canteen,247,Expense,Food
+2026-10-30,Canteen,132,Expense,Food
+2026-11-01,Salary,30000,Income,Salary
+2026-11-02,Train pass,205,Expense,Travel
+2026-11-03,House rent,9000,Expense,Rent
+2026-11-03,Canteen,210,Expense,Food
+2026-11-04,Canteen,252,Expense,Food
+2026-11-05,Metro recharge,225,Expense,Travel
+2026-11-05,Canteen,271,Expense,Food
+2026-11-09,Canteen,314,Expense,Food
+2026-11-09,Metro recharge,69,Expense,Travel
+2026-11-11,Uber ride,226,Expense,Travel
+2026-11-11,Metro recharge,176,Expense,Travel
+2026-11-13,Metro recharge,251,Expense,Travel
+2026-11-15,Zomato order,168,Expense,Food
+2026-11-16,Canteen,116,Expense,Food
+2026-11-18,DMart,686,Expense,Groceries
+2026-11-20,Zomato order,482,Expense,Food
+2026-11-20,BigBasket,599,Expense,Groceries
+2026-11-22,BigBasket,670,Expense,Groceries
+2026-11-23,Metro recharge,148,Expense,Travel
+2026-11-26,Canteen,258,Expense,Food
+2026-11-26,Zomato order,239,Expense,Food
+2026-11-26,BigBasket,680,Expense,Groceries
+2026-11-28,Train pass,279,Expense,Travel
+2026-11-30,Swiggy order,485,Expense,Food

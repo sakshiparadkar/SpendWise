@@ -1,0 +1,531 @@
+date,description,amount,type,category
+2025-12-01,Salary,35000,Income,Salary
+2025-12-01,Kirana store,1038,Expense,Groceries
+2025-12-02,Canteen,413,Expense,Food
+2025-12-02,Swiggy order,344,Expense,Food
+2025-12-02,Amazon,828,Expense,Shopping
+2025-12-03,House rent,11000,Expense,Rent
+2025-12-04,Uber ride,142,Expense,Travel
+2025-12-06,Canteen,580,Expense,Food
+2025-12-06,Train pass,261,Expense,Travel
+2025-12-06,Canteen,411,Expense,Food
+2025-12-07,Train pass,173,Expense,Travel
+2025-12-08,Flipkart,787,Expense,Shopping
+2025-12-08,Zomato order,497,Expense,Food
+2025-12-08,DMart,967,Expense,Groceries
+2025-12-10,Kirana store,496,Expense,Groceries
+2025-12-11,Train pass,112,Expense,Travel
+2025-12-13,Mobile recharge,979,Expense,Bills
+2025-12-13,Kirana store,891,Expense,Groceries
+2025-12-14,Zomato order,414,Expense,Food
+2025-12-15,Zomato order,382,Expense,Food
+2025-12-15,Swiggy order,468,Expense,Food
+2025-12-16,Electricity bill,537,Expense,Bills
+2025-12-17,Zomato order,190,Expense,Food
+2025-12-17,Uber ride,207,Expense,Travel
+2025-12-19,Zomato order,569,Expense,Food
+2025-12-19,Flipkart,1842,Expense,Shopping
+2025-12-19,Train pass,206,Expense,Travel
+2025-12-20,Zomato order,221,Expense,Food
+2025-12-20,Train pass,168,Expense,Travel
+2025-12-21,Canteen,281,Expense,Food
+2025-12-22,Canteen,201,Expense,Food
+2025-12-23,Electricity bill,986,Expense,Bills
+2025-12-25,Metro recharge,318,Expense,Travel
+2025-12-25,Swiggy order,441,Expense,Food
+2025-12-26,Swiggy order,256,Expense,Food
+2025-12-28,Uber ride,126,Expense,Travel
+2025-12-28,Flipkart,1560,Expense,Shopping
+2025-12-29,BigBasket,982,Expense,Groceries
+2025-12-29,Swiggy order,433,Expense,Food
+2025-12-30,Swiggy order,588,Expense,Food
+2025-12-30,Train pass,145,Expense,Travel
+2025-12-30,Swiggy order,291,Expense,Food
+2025-12-31,Myntra,2149,Expense,Shopping
+2025-12-31,Amazon,1127,Expense,Shopping
+2026-01-01,Swiggy order,411,Expense,Food
+2026-01-01,Electricity bill,950,Expense,Bills
+2026-01-01,Salary,35000,Income,Salary
+2026-01-01,Kirana store,1100,Expense,Groceries
+2026-01-01,Zomato order,318,Expense,Food
+2026-01-02,Zomato order,214,Expense,Food
+2026-01-03,House rent,11000,Expense,Rent
+2026-01-04,Metro recharge,253,Expense,Travel
+2026-01-05,Zomato order,469,Expense,Food
+2026-01-05,Swiggy order,502,Expense,Food
+2026-01-06,Metro recharge,148,Expense,Travel
+2026-01-06,Uber ride,117,Expense,Travel
+2026-01-08,Amazon,1560,Expense,Shopping
+2026-01-10,Canteen,339,Expense,Food
+2026-01-10,Zomato order,587,Expense,Food
+2026-01-10,Zomato order,248,Expense,Food
+2026-01-10,Train pass,112,Expense,Travel
+2026-01-10,Canteen,328,Expense,Food
+2026-01-12,Electricity bill,365,Expense,Bills
+2026-01-12,Uber ride,158,Expense,Travel
+2026-01-13,DMart,846,Expense,Groceries
+2026-01-15,Metro recharge,289,Expense,Travel
+2026-01-16,Zomato order,199,Expense,Food
+2026-01-18,Uber ride,304,Expense,Travel
+2026-01-18,BigBasket,632,Expense,Groceries
+2026-01-18,Canteen,487,Expense,Food
+2026-01-20,Uber ride,212,Expense,Travel
+2026-01-20,Myntra,2176,Expense,Shopping
+2026-01-20,Myntra,2077,Expense,Shopping
+2026-01-21,Swiggy order,402,Expense,Food
+2026-01-22,Zomato order,334,Expense,Food
+2026-01-23,Canteen,340,Expense,Food
+2026-01-25,Canteen,400,Expense,Food
+2026-01-26,Kirana store,1073,Expense,Groceries
+2026-01-26,Metro recharge,176,Expense,Travel
+2026-01-26,Flipkart,2084,Expense,Shopping
+2026-01-27,Zomato order,504,Expense,Food
+2026-01-27,Train pass,164,Expense,Travel
+2026-01-27,WiFi,759,Expense,Bills
+2026-01-29,Zomato order,406,Expense,Food
+2026-01-29,Flipkart,773,Expense,Shopping
+2026-01-30,Kirana store,549,Expense,Groceries
+2026-01-30,Canteen,180,Expense,Food
+2026-01-30,Amazon,1254,Expense,Shopping
+2026-02-01,Salary,35000,Income,Salary
+2026-02-02,Swiggy order,422,Expense,Food
+2026-02-02,Train pass,225,Expense,Travel
+2026-02-02,Amazon,1687,Expense,Shopping
+2026-02-03,Train pass,90,Expense,Travel
+2026-02-03,House rent,11000,Expense,Rent
+2026-02-04,Zomato order,573,Expense,Food
+2026-02-04,BigBasket,1022,Expense,Groceries
+2026-02-05,Mobile recharge,901,Expense,Bills
+2026-02-06,Zomato order,484,Expense,Food
+2026-02-06,Flipkart,907,Expense,Shopping
+2026-02-07,Zomato order,586,Expense,Food
+2026-02-07,Canteen,495,Expense,Food
+2026-02-08,Zomato order,239,Expense,Food
+2026-02-10,Canteen,395,Expense,Food
+2026-02-10,Zomato order,630,Expense,Food
+2026-02-10,Amazon,1671,Expense,Shopping
+2026-02-11,BigBasket,704,Expense,Groceries
+2026-02-12,Zomato order,542,Expense,Food
+2026-02-12,Metro recharge,126,Expense,Travel
+2026-02-13,Uber ride,314,Expense,Travel
+2026-02-13,Metro recharge,273,Expense,Travel
+2026-02-13,Zomato order,435,Expense,Food
+2026-02-14,Kirana store,946,Expense,Groceries
+2026-02-14,Swiggy order,327,Expense,Food
+2026-02-15,Canteen,460,Expense,Food
+2026-02-15,Flipkart,1368,Expense,Shopping
+2026-02-15,Zomato order,319,Expense,Food
+2026-02-17,Metro recharge,392,Expense,Travel
+2026-02-17,Uber ride,280,Expense,Travel
+2026-02-18,Flipkart,2160,Expense,Shopping
+2026-02-19,Swiggy order,487,Expense,Food
+2026-02-19,Myntra,1849,Expense,Shopping
+2026-02-19,Train pass,236,Expense,Travel
+2026-02-19,DMart,1166,Expense,Groceries
+2026-02-21,Zomato order,290,Expense,Food
+2026-02-21,Mobile recharge,926,Expense,Bills
+2026-02-22,Uber ride,142,Expense,Travel
+2026-02-24,Canteen,494,Expense,Food
+2026-02-25,Metro recharge,218,Expense,Travel
+2026-02-25,Zomato order,533,Expense,Food
+2026-02-26,Kirana store,1259,Expense,Groceries
+2026-02-28,Canteen,311,Expense,Food
+2026-02-28,Mobile recharge,887,Expense,Bills
+2026-03-01,Amazon,2151,Expense,Shopping
+2026-03-01,Swiggy order,267,Expense,Food
+2026-03-01,Salary,35000,Income,Salary
+2026-03-02,Canteen,430,Expense,Food
+2026-03-02,Swiggy order,420,Expense,Food
+2026-03-02,Amazon,1411,Expense,Shopping
+2026-03-03,House rent,11000,Expense,Rent
+2026-03-04,Metro recharge,427,Expense,Travel
+2026-03-04,Kirana store,1088,Expense,Groceries
+2026-03-05,Metro recharge,255,Expense,Travel
+2026-03-05,Train pass,172,Expense,Travel
+2026-03-06,Electricity bill,555,Expense,Bills
+2026-03-06,Swiggy order,236,Expense,Food
+2026-03-06,Swiggy order,597,Expense,Food
+2026-03-07,Canteen,287,Expense,Food
+2026-03-07,Canteen,626,Expense,Food
+2026-03-08,Uber ride,171,Expense,Travel
+2026-03-09,Canteen,419,Expense,Food
+2026-03-10,Flipkart,852,Expense,Shopping
+2026-03-11,Kirana store,833,Expense,Groceries
+2026-03-11,Electricity bill,919,Expense,Bills
+2026-03-12,Uber ride,352,Expense,Travel
+2026-03-12,Zomato order,337,Expense,Food
+2026-03-12,Flipkart,1756,Expense,Shopping
+2026-03-14,Zomato order,450,Expense,Food
+2026-03-15,Zomato order,632,Expense,Food
+2026-03-15,Myntra,1728,Expense,Shopping
+2026-03-16,Metro recharge,425,Expense,Travel
+2026-03-16,Amazon,1944,Expense,Shopping
+2026-03-18,Canteen,273,Expense,Food
+2026-03-20,Swiggy order,502,Expense,Food
+2026-03-20,Canteen,572,Expense,Food
+2026-03-21,Uber ride,427,Expense,Travel
+2026-03-21,Zomato order,412,Expense,Food
+2026-03-22,Mobile recharge,556,Expense,Bills
+2026-03-22,BigBasket,849,Expense,Groceries
+2026-03-23,Metro recharge,337,Expense,Travel
+2026-03-23,DMart,550,Expense,Groceries
+2026-03-25,Metro recharge,232,Expense,Travel
+2026-03-27,Metro recharge,445,Expense,Travel
+2026-03-28,Canteen,401,Expense,Food
+2026-03-29,Swiggy order,242,Expense,Food
+2026-03-30,BigBasket,1119,Expense,Groceries
+2026-03-30,Swiggy order,568,Expense,Food
+2026-04-01,Salary,35000,Income,Salary
+2026-04-01,Uber ride,455,Expense,Travel
+2026-04-02,Flipkart,2342,Expense,Shopping
+2026-04-02,Zomato order,555,Expense,Food
+2026-04-03,House rent,11000,Expense,Rent
+2026-04-03,Zomato order,504,Expense,Food
+2026-04-03,Train pass,385,Expense,Travel
+2026-04-06,Train pass,289,Expense,Travel
+2026-04-06,Flipkart,871,Expense,Shopping
+2026-04-06,Canteen,267,Expense,Food
+2026-04-06,DMart,406,Expense,Groceries
+2026-04-06,Canteen,674,Expense,Food
+2026-04-07,Canteen,483,Expense,Food
+2026-04-07,Swiggy order,300,Expense,Food
+2026-04-08,Mobile recharge,880,Expense,Bills
+2026-04-08,Train pass,202,Expense,Travel
+2026-04-09,Swiggy order,353,Expense,Food
+2026-04-12,Myntra,1252,Expense,Shopping
+2026-04-12,Amazon,1988,Expense,Shopping
+2026-04-12,Swiggy order,308,Expense,Food
+2026-04-13,Mobile recharge,896,Expense,Bills
+2026-04-14,WiFi,1103,Expense,Bills
+2026-04-14,Metro recharge,313,Expense,Travel
+2026-04-14,Canteen,539,Expense,Food
+2026-04-14,Canteen,432,Expense,Food
+2026-04-16,Myntra,1105,Expense,Shopping
+2026-04-18,Canteen,210,Expense,Food
+2026-04-18,Uber ride,191,Expense,Travel
+2026-04-20,Uber ride,164,Expense,Travel
+2026-04-21,Kirana store,476,Expense,Groceries
+2026-04-23,Swiggy order,453,Expense,Food
+2026-04-24,Zomato order,419,Expense,Food
+2026-04-24,DMart,1176,Expense,Groceries
+2026-04-24,Uber ride,123,Expense,Travel
+2026-04-24,DMart,472,Expense,Groceries
+2026-04-25,Swiggy order,211,Expense,Food
+2026-04-25,DMart,1099,Expense,Groceries
+2026-04-26,Canteen,674,Expense,Food
+2026-04-27,Canteen,438,Expense,Food
+2026-04-28,Amazon,886,Expense,Shopping
+2026-04-29,Swiggy order,480,Expense,Food
+2026-04-29,Train pass,383,Expense,Travel
+2026-04-30,Swiggy order,343,Expense,Food
+2026-04-30,Train pass,326,Expense,Travel
+2026-05-01,BigBasket,1126,Expense,Groceries
+2026-05-01,Canteen,486,Expense,Food
+2026-05-01,Swiggy order,643,Expense,Food
+2026-05-01,Canteen,380,Expense,Food
+2026-05-01,Salary,35000,Income,Salary
+2026-05-02,Train pass,203,Expense,Travel
+2026-05-02,Zomato order,613,Expense,Food
+2026-05-03,House rent,11000,Expense,Rent
+2026-05-03,WiFi,734,Expense,Bills
+2026-05-04,Swiggy order,580,Expense,Food
+2026-05-05,Zomato order,393,Expense,Food
+2026-05-06,Uber ride,197,Expense,Travel
+2026-05-09,Train pass,115,Expense,Travel
+2026-05-09,WiFi,1083,Expense,Bills
+2026-05-10,Myntra,1671,Expense,Shopping
+2026-05-12,Uber ride,110,Expense,Travel
+2026-05-14,Uber ride,141,Expense,Travel
+2026-05-14,Swiggy order,204,Expense,Food
+2026-05-14,Swiggy order,528,Expense,Food
+2026-05-14,Mobile recharge,743,Expense,Bills
+2026-05-15,Metro recharge,196,Expense,Travel
+2026-05-16,Swiggy order,618,Expense,Food
+2026-05-17,Amazon,820,Expense,Shopping
+2026-05-17,Uber ride,170,Expense,Travel
+2026-05-19,Swiggy order,242,Expense,Food
+2026-05-19,Kirana store,402,Expense,Groceries
+2026-05-21,Uber ride,445,Expense,Travel
+2026-05-21,Zomato order,500,Expense,Food
+2026-05-22,Zomato order,201,Expense,Food
+2026-05-23,Train pass,428,Expense,Travel
+2026-05-23,Zomato order,423,Expense,Food
+2026-05-24,DMart,1212,Expense,Groceries
+2026-05-24,Zomato order,407,Expense,Food
+2026-05-25,Flipkart,1366,Expense,Shopping
+2026-05-26,Zomato order,666,Expense,Food
+2026-05-26,Canteen,387,Expense,Food
+2026-05-26,Myntra,831,Expense,Shopping
+2026-05-26,Swiggy order,214,Expense,Food
+2026-05-26,Metro recharge,367,Expense,Travel
+2026-05-27,Canteen,207,Expense,Food
+2026-05-27,Flipkart,2598,Expense,Shopping
+2026-05-27,Flipkart,722,Expense,Shopping
+2026-05-29,BigBasket,686,Expense,Groceries
+2026-05-31,DMart,502,Expense,Groceries
+2026-06-01,Myntra,2067,Expense,Shopping
+2026-06-01,Canteen,288,Expense,Food
+2026-06-01,Salary,35000,Income,Salary
+2026-06-03,Amazon,2476,Expense,Shopping
+2026-06-03,House rent,11000,Expense,Rent
+2026-06-03,Canteen,668,Expense,Food
+2026-06-04,Flipkart,2378,Expense,Shopping
+2026-06-04,Kirana store,1373,Expense,Groceries
+2026-06-04,Metro recharge,418,Expense,Travel
+2026-06-05,Train pass,332,Expense,Travel
+2026-06-05,WiFi,898,Expense,Bills
+2026-06-06,Mobile recharge,599,Expense,Bills
+2026-06-06,Amazon,2192,Expense,Shopping
+2026-06-06,Mobile recharge,457,Expense,Bills
+2026-06-07,Canteen,224,Expense,Food
+2026-06-08,Zomato order,381,Expense,Food
+2026-06-09,Flipkart,1894,Expense,Shopping
+2026-06-11,Amazon,2640,Expense,Shopping
+2026-06-12,Canteen,708,Expense,Food
+2026-06-13,Canteen,389,Expense,Food
+2026-06-14,Swiggy order,537,Expense,Food
+2026-06-15,Swiggy order,367,Expense,Food
+2026-06-15,Swiggy order,474,Expense,Food
+2026-06-15,Swiggy order,223,Expense,Food
+2026-06-15,DMart,1314,Expense,Groceries
+2026-06-16,Uber ride,410,Expense,Travel
+2026-06-17,Canteen,625,Expense,Food
+2026-06-18,Swiggy order,317,Expense,Food
+2026-06-18,Kirana store,948,Expense,Groceries
+2026-06-19,Metro recharge,395,Expense,Travel
+2026-06-20,BigBasket,444,Expense,Groceries
+2026-06-21,Swiggy order,208,Expense,Food
+2026-06-21,Swiggy order,626,Expense,Food
+2026-06-21,Uber ride,176,Expense,Travel
+2026-06-22,Zomato order,672,Expense,Food
+2026-06-22,Swiggy order,286,Expense,Food
+2026-06-24,Kirana store,405,Expense,Groceries
+2026-06-25,Metro recharge,185,Expense,Travel
+2026-06-25,Uber ride,485,Expense,Travel
+2026-06-26,Uber ride,437,Expense,Travel
+2026-06-27,Uber ride,269,Expense,Travel
+2026-06-27,Zomato order,327,Expense,Food
+2026-06-27,Uber ride,355,Expense,Travel
+2026-06-28,Swiggy order,454,Expense,Food
+2026-07-01,Zomato order,503,Expense,Food
+2026-07-01,Salary,35000,Income,Salary
+2026-07-02,Uber ride,132,Expense,Travel
+2026-07-02,Zomato order,284,Expense,Food
+2026-07-03,House rent,11000,Expense,Rent
+2026-07-03,BigBasket,1152,Expense,Groceries
+2026-07-04,Metro recharge,437,Expense,Travel
+2026-07-04,Canteen,438,Expense,Food
+2026-07-04,Swiggy order,763,Expense,Food
+2026-07-06,Zomato order,568,Expense,Food
+2026-07-06,Flipkart,2512,Expense,Shopping
+2026-07-06,DMart,1205,Expense,Groceries
+2026-07-07,Metro recharge,144,Expense,Travel
+2026-07-07,Flipkart,1041,Expense,Shopping
+2026-07-09,Zomato order,286,Expense,Food
+2026-07-09,Swiggy order,431,Expense,Food
+2026-07-10,Metro recharge,347,Expense,Travel
+2026-07-11,Metro recharge,461,Expense,Travel
+2026-07-12,Metro recharge,109,Expense,Travel
+2026-07-13,Electricity bill,1328,Expense,Bills
+2026-07-13,Swiggy order,238,Expense,Food
+2026-07-13,Zomato order,216,Expense,Food
+2026-07-13,Canteen,458,Expense,Food
+2026-07-14,Swiggy order,356,Expense,Food
+2026-07-14,Metro recharge,168,Expense,Travel
+2026-07-14,Train pass,382,Expense,Travel
+2026-07-15,Swiggy order,479,Expense,Food
+2026-07-15,Zomato order,296,Expense,Food
+2026-07-15,Canteen,383,Expense,Food
+2026-07-15,Uber ride,376,Expense,Travel
+2026-07-15,Train pass,310,Expense,Travel
+2026-07-16,Swiggy order,206,Expense,Food
+2026-07-17,Amazon,1589,Expense,Shopping
+2026-07-18,Electricity bill,1282,Expense,Bills
+2026-07-19,Mobile recharge,1139,Expense,Bills
+2026-07-20,Swiggy order,434,Expense,Food
+2026-07-21,BigBasket,944,Expense,Groceries
+2026-07-23,DMart,710,Expense,Groceries
+2026-07-25,Amazon,2443,Expense,Shopping
+2026-07-30,Amazon,1035,Expense,Shopping
+2026-07-30,Swiggy order,262,Expense,Food
+2026-07-30,Kirana store,400,Expense,Groceries
+2026-07-30,Amazon,751,Expense,Shopping
+2026-07-30,Canteen,659,Expense,Food
+2026-08-01,Salary,35000,Income,Salary
+2026-08-03,House rent,11000,Expense,Rent
+2026-08-04,DMart,713,Expense,Groceries
+2026-08-05,Swiggy order,279,Expense,Food
+2026-08-05,Canteen,387,Expense,Food
+2026-08-06,WiFi,1234,Expense,Bills
+2026-08-06,Myntra,923,Expense,Shopping
+2026-08-06,Flipkart,820,Expense,Shopping
+2026-08-09,Zomato order,747,Expense,Food
+2026-08-09,Myntra,878,Expense,Shopping
+2026-08-10,DMart,889,Expense,Groceries
+2026-08-10,Train pass,352,Expense,Travel
+2026-08-10,Swiggy order,694,Expense,Food
+2026-08-10,Zomato order,779,Expense,Food
+2026-08-12,Train pass,410,Expense,Travel
+2026-08-12,Myntra,2382,Expense,Shopping
+2026-08-13,Train pass,218,Expense,Travel
+2026-08-14,Train pass,161,Expense,Travel
+2026-08-17,WiFi,723,Expense,Bills
+2026-08-18,Canteen,583,Expense,Food
+2026-08-19,Uber ride,230,Expense,Travel
+2026-08-19,DMart,1161,Expense,Groceries
+2026-08-20,Swiggy order,349,Expense,Food
+2026-08-20,Metro recharge,243,Expense,Travel
+2026-08-20,BigBasket,484,Expense,Groceries
+2026-08-21,Zomato order,556,Expense,Food
+2026-08-21,Electricity bill,1321,Expense,Bills
+2026-08-21,Metro recharge,168,Expense,Travel
+2026-08-21,Swiggy order,496,Expense,Food
+2026-08-22,BigBasket,1108,Expense,Groceries
+2026-08-22,Swiggy order,492,Expense,Food
+2026-08-22,Canteen,481,Expense,Food
+2026-08-23,Zomato order,242,Expense,Food
+2026-08-23,Metro recharge,385,Expense,Travel
+2026-08-23,Canteen,712,Expense,Food
+2026-08-23,Uber ride,374,Expense,Travel
+2026-08-24,Train pass,250,Expense,Travel
+2026-08-25,Zomato order,514,Expense,Food
+2026-08-26,Canteen,602,Expense,Food
+2026-08-26,Swiggy order,379,Expense,Food
+2026-08-28,Myntra,1524,Expense,Shopping
+2026-08-28,Zomato order,499,Expense,Food
+2026-08-31,Myntra,1697,Expense,Shopping
+2026-08-31,Zomato order,759,Expense,Food
+2026-09-01,Salary,35000,Income,Salary
+2026-09-01,Myntra,1702,Expense,Shopping
+2026-09-03,House rent,11000,Expense,Rent
+2026-09-03,Uber ride,327,Expense,Travel
+2026-09-04,Canteen,448,Expense,Food
+2026-09-05,Swiggy order,680,Expense,Food
+2026-09-06,Myntra,2590,Expense,Shopping
+2026-09-06,BigBasket,495,Expense,Groceries
+2026-09-07,Swiggy order,775,Expense,Food
+2026-09-07,Myntra,736,Expense,Shopping
+2026-09-08,Swiggy order,298,Expense,Food
+2026-09-09,Uber ride,435,Expense,Travel
+2026-09-09,Zomato order,670,Expense,Food
+2026-09-10,Swiggy order,789,Expense,Food
+2026-09-10,Canteen,207,Expense,Food
+2026-09-11,DMart,1295,Expense,Groceries
+2026-09-12,Canteen,690,Expense,Food
+2026-09-12,Zomato order,768,Expense,Food
+2026-09-13,Train pass,331,Expense,Travel
+2026-09-13,DMart,1056,Expense,Groceries
+2026-09-13,Canteen,237,Expense,Food
+2026-09-15,Uber ride,257,Expense,Travel
+2026-09-15,Train pass,152,Expense,Travel
+2026-09-18,DMart,612,Expense,Groceries
+2026-09-19,Myntra,768,Expense,Shopping
+2026-09-19,Uber ride,135,Expense,Travel
+2026-09-20,BigBasket,874,Expense,Groceries
+2026-09-21,Zomato order,472,Expense,Food
+2026-09-22,Swiggy order,557,Expense,Food
+2026-09-23,Swiggy order,743,Expense,Food
+2026-09-24,WiFi,1477,Expense,Bills
+2026-09-24,Canteen,457,Expense,Food
+2026-09-26,Uber ride,315,Expense,Travel
+2026-09-26,Zomato order,4200,Expense,Food
+2026-09-27,Zomato order,359,Expense,Food
+2026-09-28,Zomato order,737,Expense,Food
+2026-09-28,Amazon,2386,Expense,Shopping
+2026-09-28,Train pass,259,Expense,Travel
+2026-09-28,Mobile recharge,1027,Expense,Bills
+2026-09-29,Metro recharge,416,Expense,Travel
+2026-09-29,Myntra,2001,Expense,Shopping
+2026-09-29,Electricity bill,537,Expense,Bills
+2026-09-30,Zomato order,320,Expense,Food
+2026-09-30,Train pass,390,Expense,Travel
+2026-09-30,Canteen,349,Expense,Food
+2026-10-01,Salary,35000,Income,Salary
+2026-10-02,Electricity bill,1124,Expense,Bills
+2026-10-03,House rent,11000,Expense,Rent
+2026-10-04,Flipkart,2755,Expense,Shopping
+2026-10-05,Swiggy order,339,Expense,Food
+2026-10-05,Amazon,2042,Expense,Shopping
+2026-10-06,Myntra,2048,Expense,Shopping
+2026-10-07,Canteen,237,Expense,Food
+2026-10-08,Uber ride,118,Expense,Travel
+2026-10-09,Zomato order,476,Expense,Food
+2026-10-10,DMart,1382,Expense,Groceries
+2026-10-10,Kirana store,1118,Expense,Groceries
+2026-10-10,Swiggy order,782,Expense,Food
+2026-10-11,Flipkart,2735,Expense,Shopping
+2026-10-11,Uber ride,158,Expense,Travel
+2026-10-12,Canteen,564,Expense,Food
+2026-10-12,Flipkart,1217,Expense,Shopping
+2026-10-13,Swiggy order,832,Expense,Food
+2026-10-15,Train pass,195,Expense,Travel
+2026-10-15,Train pass,173,Expense,Travel
+2026-10-16,Zomato order,450,Expense,Food
+2026-10-16,Swiggy order,508,Expense,Food
+2026-10-16,BigBasket,697,Expense,Groceries
+2026-10-17,WiFi,1145,Expense,Bills
+2026-10-18,Canteen,399,Expense,Food
+2026-10-19,Swiggy order,795,Expense,Food
+2026-10-20,Kirana store,1330,Expense,Groceries
+2026-10-20,Uber ride,263,Expense,Travel
+2026-10-20,Train pass,287,Expense,Travel
+2026-10-20,Swiggy order,394,Expense,Food
+2026-10-20,Zomato order,633,Expense,Food
+2026-10-20,Electricity bill,489,Expense,Bills
+2026-10-20,Zomato order,470,Expense,Food
+2026-10-21,DMart,983,Expense,Groceries
+2026-10-21,Canteen,508,Expense,Food
+2026-10-22,Swiggy order,826,Expense,Food
+2026-10-22,Train pass,261,Expense,Travel
+2026-10-23,Zomato order,403,Expense,Food
+2026-10-25,Metro recharge,485,Expense,Travel
+2026-10-26,Metro recharge,444,Expense,Travel
+2026-10-28,Flipkart,1069,Expense,Shopping
+2026-10-30,Swiggy order,760,Expense,Food
+2026-10-31,Uber ride,246,Expense,Travel
+2026-10-31,Canteen,745,Expense,Food
+2026-11-01,Salary,35000,Income,Salary
+2026-11-01,Metro recharge,563,Expense,Travel
+2026-11-02,Myntra,2019,Expense,Shopping
+2026-11-03,House rent,11000,Expense,Rent
+2026-11-03,Amazon,2206,Expense,Shopping
+2026-11-03,Zomato order,297,Expense,Food
+2026-11-04,Zomato order,803,Expense,Food
+2026-11-04,BigBasket,840,Expense,Groceries
+2026-11-06,WiFi,889,Expense,Bills
+2026-11-06,Uber ride,314,Expense,Travel
+2026-11-06,Zomato order,659,Expense,Food
+2026-11-07,Myntra,15500,Expense,Shopping
+2026-11-07,Myntra,1159,Expense,Shopping
+2026-11-07,Zomato order,611,Expense,Food
+2026-11-08,Canteen,482,Expense,Food
+2026-11-09,Zomato order,233,Expense,Food
+2026-11-09,Metro recharge,259,Expense,Travel
+2026-11-10,Zomato order,720,Expense,Food
+2026-11-10,Train pass,425,Expense,Travel
+2026-11-11,Canteen,244,Expense,Food
+2026-11-12,Canteen,271,Expense,Food
+2026-11-12,Zomato order,693,Expense,Food
+2026-11-13,Kirana store,1239,Expense,Groceries
+2026-11-14,Train pass,463,Expense,Travel
+2026-11-16,Uber ride,522,Expense,Travel
+2026-11-16,Canteen,851,Expense,Food
+2026-11-18,Myntra,2516,Expense,Shopping
+2026-11-18,Mobile recharge,1226,Expense,Bills
+2026-11-18,Uber ride,511,Expense,Travel
+2026-11-20,Kirana store,932,Expense,Groceries
+2026-11-21,BigBasket,1049,Expense,Groceries
+2026-11-21,Swiggy order,833,Expense,Food
+2026-11-21,Swiggy order,283,Expense,Food
+2026-11-22,Amazon,2740,Expense,Shopping
+2026-11-23,Train pass,189,Expense,Travel
+2026-11-24,Train pass,521,Expense,Travel
+2026-11-24,Canteen,247,Expense,Food
+2026-11-24,Zomato order,507,Expense,Food
+2026-11-26,Amazon,2596,Expense,Shopping
+2026-11-27,Mobile recharge,800,Expense,Bills
+2026-11-28,Canteen,643,Expense,Food
+2026-11-28,Uber ride,215,Expense,Travel
+2026-11-28,Swiggy order,377,Expense,Food
+2026-11-30,Zomato order,531,Expense,Food
+2026-11-30,Kirana store,1054,Expense,Groceries

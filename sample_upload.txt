@@ -1,0 +1,5 @@
+date,description,amount,type,category
+2026-12-01,Salary,30000,Income,Salary
+2026-12-01,Swiggy order,450,Expense,Food
+2026-12-02,Metro recharge,200,Expense,Travel
+2026-12-05,DMart,1200,Expense,Groceries
